@@ -114,7 +114,8 @@ Use **Options → Display → Frame rate limit** to select a rate your device ca
 
 - **Lower the cost of the 3D scene.** Under **Display**, try one step lower in **3D resolution**. This reduces the resolution of the scene while keeping menus and HUD at the selected picture size.
 - **Tune a heavy map separately.** Open **Options → Maps** and select the **Performance** preset for that map. Try it in an open sightline, such as looking down Easy Street toward Junction in Shadows of Evil.
-- **Reduce the full picture size.** If you still want a lighter workload, set **Display → Picture size** to **1280 × 720**. Select **Spatial upscaling → Natural** if you prefer its look when the game is scaled to fit.
+- **Start at 900p on Thor.** Open **Options → Display**, set **Picture size** to **1600 × 900**, and choose **System scaling** under **Spatial upscaling**. Try **1920 × 1080** for sharper UI or **1280 × 720** if you need more headroom.
+- **Let scene resolution adjust.** Set **Adaptive 3D resolution** to a target within your frame-rate limit. On Thor, it can lower the scene to 50% during demanding views and raise it back toward your selected 3D resolution when there is headroom.
 
 Turn on **Options → Advanced → Handheld monitor** to check FPS and frame times. Compare settings from the same spot and camera angle.
 

@@ -36,7 +36,7 @@ Install [**OpenOps3.apk**](https://github.com/Maddex712/Open-Ops-3/releases/late
 The English base game includes **Shadows of Evil**. It downloads about 30 GB and takes about 35 GB on disk. Start with **40 GB free** for the base game. For DLC, check the space estimate in the app.
 
 1. On the handheld, open **Game files → Install from Steam**.
-2. On your phone, open Steam Guard in the **Steam** mobile app. Scan the QR code and approve sign-in with your own account. Starting in v0.4.10, if Steam lists *Black Ops III* in your family library, **Account** shows **Shared**.
+2. On your phone, open Steam Guard in the **Steam** mobile app. Scan the QR code and approve sign-in with your own account. If you borrow *Black Ops III*, v0.4.11 checks your Steam Families library directly when the game is missing from your personal library. Look for **Shared** on the **Account** page.
 3. Choose **Black Ops III + owned DLC** to include your owned Zombies maps or **Base game only** to save space. If no DLC is listed, choose **Install** next to **Black Ops III**.
 4. When **Game files ready** appears, choose **Done**.
 
@@ -123,7 +123,7 @@ Turn on **Options → Advanced → Handheld monitor** to check FPS and frame tim
 
 ## Troubleshooting
 
-- **Steam can’t confirm access.** Check that *Black Ops III* appears in the signed-in account’s Steam library and includes Zombies. For Steam Families, use Open Ops 3 v0.4.10 or later. Open **Account** and select **Retry** or **Check Steam licence again**. If Steam refuses a download, check that the shared copy is still available to your account.
+- **Steam can’t confirm access.** Check that *Black Ops III* appears in the signed-in account’s Steam library and includes Zombies. If a family copy showed **Unconfirmed** in v0.4.10, choose **Update app**, then open **Game files → Install from Steam → Account** and select **Retry**. The message under *Black Ops III* tells you whether Steam found your family or listed a shared copy. If Steam refuses a download, check that the shared copy is still available to your account.
 - **A map is missing.** Check **Game files** for imports or use **Options → Storage** to verify and repair your files.
 - **The game stops.** Check the launcher’s last error or open **Options → Advanced** for the log. Include your version, device, and map when [reporting an issue](https://github.com/Maddex712/Open-Ops-3/issues).
 

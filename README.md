@@ -2,7 +2,7 @@
 
 <h1 align="center">Open Ops 3</h1>
 
-<p align="center">Play solo <em>Call of Duty: Black Ops III</em> Zombies on Android with your own Steam copy.</p>
+<p align="center">Play solo <em>Call of Duty: Black Ops III</em> Zombies on Android with a personal or eligible Steam Families copy.</p>
 
 <p align="center">
   <a href="https://github.com/Maddex712/Open-Ops-3/stargazers"><img src="https://img.shields.io/github/stars/Maddex712/Open-Ops-3?label=Stars&amp;logo=github" alt="Stars"></a>
@@ -23,7 +23,7 @@
   <a href="https://github.com/Maddex712/Open-Ops-3/releases/latest">Release notes</a>
 </p>
 
-Install your owned game and DLC directly from Steam on the handheld, browse Workshop maps, and save a solo match mid-round. Use **Map library** to jump into a map, mark favorites, or check your best rounds. **Continue Playing** loads your latest saved round.
+Install the game and your licensed DLC directly from Steam on the handheld, browse Workshop maps, and save a solo match mid-round. Use **Map library** to jump into a map, mark favorites, or check your best rounds. **Continue Playing** loads your latest saved round.
 
 ## Setup
 
@@ -36,9 +36,11 @@ Install [**OpenOps3.apk**](https://github.com/Maddex712/Open-Ops-3/releases/late
 The English base game includes **Shadows of Evil**. It downloads about 30 GB and takes about 35 GB on disk. Start with **40 GB free** for the base game. For DLC, check the space estimate in the app.
 
 1. On the handheld, open **Game files → Install from Steam**.
-2. On your phone, open Steam Guard in the **Steam** mobile app. Scan the QR code and approve sign-in with the account that owns the game.
-3. Choose **Black Ops III + owned DLC** to include your owned Zombies maps or **Base game only** to save space. If you own only the base game, choose **Install** next to **Black Ops III**.
+2. On your phone, open Steam Guard in the **Steam** mobile app. Scan the QR code and approve sign-in with your own account. Starting in v0.4.10, if Steam lists *Black Ops III* in your family library, **Account** shows **Shared**.
+3. Choose **Black Ops III + owned DLC** to include your owned Zombies maps or **Base game only** to save space. If no DLC is listed, choose **Install** next to **Black Ops III**.
 4. When **Game files ready** appears, choose **Done**.
+
+Steam must authorize the game files for your account. A shared base game does not automatically unlock DLC.
 
 You can leave the Steam screen while it downloads. To pause a download, select it and choose **Pause**. To continue, open **Account** and choose **Resume**.
 
@@ -82,7 +84,7 @@ Nacht der Untoten, Verrückt, Shi No Numa, Kino der Toten, Ascension, Shangri-La
 
 </details>
 
-1. Open **Maps and Workshop → Workshop** and sign in to the Steam account that owns *Black Ops III*.
+1. Open **Maps and Workshop → Workshop** and sign in to the Steam account you use for *Black Ops III*.
 2. Select a map or mod and choose **Download**. Use **Subscribe** to add it to your Steam subscriptions too.
 3. Restart the game to use the installed map.
 
@@ -121,7 +123,7 @@ Turn on **Options → Advanced → Handheld monitor** to check FPS and frame tim
 
 ## Troubleshooting
 
-- **Steam can’t confirm ownership.** Check that **Account** shows the account that owns the game, then select **Retry** or **Check Steam licence again**. Direct Steam installation requires ownership on that account. Steam Family Sharing cannot verify ownership for direct installation.
+- **Steam can’t confirm access.** Check that *Black Ops III* appears in the signed-in account’s Steam library and includes Zombies. For Steam Families, use Open Ops 3 v0.4.10 or later. Open **Account** and select **Retry** or **Check Steam licence again**. If Steam refuses a download, check that the shared copy is still available to your account.
 - **A map is missing.** Check **Game files** for imports or use **Options → Storage** to verify and repair your files.
 - **The game stops.** Check the launcher’s last error or open **Options → Advanced** for the log. Include your version, device, and map when [reporting an issue](https://github.com/Maddex712/Open-Ops-3/issues).
 
